@@ -1,0 +1,10 @@
+Michael Serbeh
+CINF 301 - Spring 2026
+January 28, 2026
+
+DigitalOcean Droplet:
+IP: 68.183.57.3
+Hostname: ubuntu-s-1vcpu-512mb-10gb-nyc3-01
+User: michael
+SSH Key: ~/.ssh/cinf301/do-c301
+Passphrase: c301
